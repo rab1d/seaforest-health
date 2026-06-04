@@ -1,0 +1,128 @@
+---
+import Base from '../layouts/Base.astro';
+
+const base = import.meta.env.BASE_URL.replace(/\/?$/, '/');
+const botanicalImg =
+  'https://lh3.googleusercontent.com/aida-public/AB6AXuDGxJWwFokTNMJLOhYhCvNtFbdpNqYQz8_hMtTt3KdvkWfcUF2XZ4x-Ew2KqUXeWVklVaByLvkkZKGxqs146befaYKNMRtaN1b24GNkBmffUcALRjiZ9FBkMme8fo8ntUHmuX6jPBdy-lTFg5FeWj7oWigED56rru3PH3NS-HubIob9QW0PNDMF0bmrbrpJ6WSR0eE0HZPqHnrrRmYCktq9y6JbkvPRLUf5qnDqE59y6qwfkC2DljwxpZs2D2qjNiLI0JaRw9i-OZbe';
+
+const insights = [
+  {
+    icon: 'monitoring',
+    title: 'Elevated Risk',
+    body: 'South Asians have a significantly higher prevalence of type 2 diabetes and cardiovascular disease compared to other ethnic groups, necessitating proactive, specialized intervention.',
+  },
+  {
+    icon: 'scale',
+    title: 'Lower BMI Thresholds',
+    body: 'Metabolic dysfunction often occurs at lower Body Mass Indexes (BMI). A "normal" Western BMI can mask visceral adiposity and significant insulin resistance in South Asians.',
+  },
+  {
+    icon: 'water_drop',
+    title: 'Insulin Resistance',
+    body: 'A genetic predisposition to severe insulin resistance requires targeted pharmacological and dietary strategies beyond standard Western medical guidelines.',
+  },
+];
+
+const conditions = ['Obesity', 'Prediabetes', 'Type 2 Diabetes (Non-Insulin)', 'Hypertension', 'Dyslipidemia', 'NAFLD'];
+---
+<Base
+  activePage="metabolic-care"
+  title="Metabolic Care - Seaforest Health"
+  description="Precision metabolic care for the South Asian diaspora — rigorous clinical science, culturally attuned lifestyle guidance, and physician-led authority."
+>
+
+  <!-- ────────── Header ────────── -->
+  <section class="max-w-[1200px] mx-auto px-8 py-xl">
+    <div class="grid grid-cols-1 lg:grid-cols-12 gap-gutter items-center">
+      <div class="lg:col-span-6 space-y-md pr-lg">
+        <h1 class="font-display-xl text-display-xl text-on-background text-balance">Precision Care for South Asian Health.</h1>
+        <p class="font-body-lg text-body-lg text-on-surface-variant">
+          Addressing the unique cardiometabolic risks of the South Asian diaspora with rigorous clinical science, culturally
+          attuned lifestyle guidance, and physician-led authority.
+        </p>
+        <div class="pt-sm">
+          <a class="inline-block bg-primary text-on-primary font-label-sm text-label-sm px-8 py-4 rounded-full hover:bg-primary-container transition-colors" href={`${base}pricing`}>
+            Consult Our Specialists
+          </a>
+        </div>
+      </div>
+      <div class="lg:col-span-6 relative">
+        <div class="aspect-square bg-surface-container-high rounded-xl overflow-hidden relative shadow-[0_20px_40px_rgba(6,27,14,0.05)] border border-surface-variant">
+          <img
+            alt="A serene botanical flat-lay of a green leaf casting a soft shadow on cream paper."
+            class="w-full h-full object-cover opacity-90 mix-blend-multiply"
+            src={botanicalImg}
+          />
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ────────── MASALA Study ────────── -->
+  <section class="bg-surface-container py-xl">
+    <div class="max-w-[1200px] mx-auto px-8">
+      <div class="mb-lg max-w-2xl">
+        <h2 class="font-headline-lg text-headline-lg text-on-background mb-sm">The MASALA Study Insights</h2>
+        <p class="font-body-lg text-body-lg text-on-surface-variant">
+          Clinical data reveals that South Asians face significant cardiometabolic risks at biological thresholds different from
+          Western populations. Our protocols are built on this foundational research.
+        </p>
+      </div>
+      <div class="grid grid-cols-1 md:grid-cols-3 gap-gutter">
+        {insights.map((card) => (
+          <div class="bg-surface-container-lowest p-lg rounded-xl border border-surface-variant hover:shadow-[0_20px_40px_rgba(6,27,14,0.08)] transition-all duration-300">
+            <span class="material-symbols-outlined text-primary text-[32px] mb-md block">{card.icon}</span>
+            <h3 class="font-headline-md text-headline-md text-on-background mb-sm">{card.title}</h3>
+            <p class="font-body-md text-body-md text-on-surface-variant">{card.body}</p>
+          </div>
+        ))}
+      </div>
+    </div>
+  </section>
+
+  <!-- ────────── Conditions ────────── -->
+  <section class="max-w-[1200px] mx-auto px-8 py-xl">
+    <div class="text-center mb-lg">
+      <h2 class="font-headline-lg text-headline-lg text-on-background">Conditions We Treat</h2>
+      <div class="w-16 h-px bg-outline-variant mx-auto mt-sm"></div>
+    </div>
+    <div class="flex flex-wrap justify-center gap-sm max-w-3xl mx-auto">
+      {conditions.map((condition) => (
+        <div class="bg-secondary-container text-on-secondary-container font-label-sm text-label-sm px-6 py-3 rounded-full">{condition}</div>
+      ))}
+    </div>
+  </section>
+
+  <!-- ────────── Approach ────────── -->
+  <section class="bg-surface-bright py-xl border-y border-surface-variant/50">
+    <div class="max-w-[1200px] mx-auto px-8">
+      <h2 class="font-headline-lg text-headline-lg text-on-background mb-lg text-center">Our Approach</h2>
+      <div class="grid grid-cols-1 md:grid-cols-2 gap-xl relative">
+        <!-- Decorative Line -->
+        <div class="hidden md:block absolute left-1/2 top-0 bottom-0 w-px bg-outline-variant -translate-x-1/2"></div>
+        <div class="space-y-md md:pr-lg">
+          <div class="w-12 h-12 bg-primary-fixed rounded-full flex items-center justify-center mb-md">
+            <span class="material-symbols-outlined text-on-primary-fixed" style="font-variation-settings: 'FILL' 1;">science</span>
+          </div>
+          <h3 class="font-headline-md text-headline-md text-on-background">Evidence-Based Pharmacology</h3>
+          <p class="font-body-md text-body-md text-on-surface-variant">
+            We deploy advanced, clinically proven interventions such as modern GLP-1 receptor agonists and statins. Our
+            prescribing protocols are rigorous, physician-managed, and tailored to individual metabolic profiles to safely reverse
+            dysfunction and promote long-term vitality.
+          </p>
+        </div>
+        <div class="space-y-md md:pl-lg">
+          <div class="w-12 h-12 bg-tertiary-fixed rounded-full flex items-center justify-center mb-md">
+            <span class="material-symbols-outlined text-on-tertiary-fixed" style="font-variation-settings: 'FILL' 1;">restaurant</span>
+          </div>
+          <h3 class="font-headline-md text-headline-md text-on-background">Culturally Adapted Lifestyle</h3>
+          <p class="font-body-md text-body-md text-on-surface-variant">
+            We don't prescribe generic Western diets. Our counseling respects and integrates your heritage. We provide actionable
+            strategies for navigating complex dietary landscapes, from Diwali feasting to proper nutrition and medication timing
+            during Ramadan fasting.
+          </p>
+        </div>
+      </div>
+    </div>
+  </section>
+</Base>

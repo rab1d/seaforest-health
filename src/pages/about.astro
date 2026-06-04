@@ -1,0 +1,107 @@
+---
+import Base from '../layouts/Base.astro';
+
+const base = import.meta.env.BASE_URL.replace(/\/?$/, '/');
+const missionImg =
+  'https://lh3.googleusercontent.com/aida-public/AB6AXuCtXTmhedPzTLCYY323uaoVXIsqTcYpxHOvbJbcla0447Z4TOgPvt0XN6UQilfswcbDHFxXYvXZdHGnFinHx5PvTlBItBtb8-IcqObe590m0pZcVgS2F6MlLdW3jlNLBe951I3H38cPRuamqfgL8vreS_mueTCJPA5GpUDZShIvhG21m1oZ_HUYNZymavgrjx23la5taJty9UM8nhK4hQYmhx7QsXkPxW9713-6umWezjKFept50uAjmtJMjx1aLSw-HoG6QzxvCq7e';
+
+const founders = [
+  {
+    img: 'https://lh3.googleusercontent.com/aida-public/AB6AXuCZ-_SIXqFNeu0Rm0Qdw7u7SWLxKJl1Lsy5DKoBXjr89bnjCn-lZuwgA8yHCXcqd-H0o-jFqYiwc91bQ64WJd3ZTyGjjGy5n3WQ5v3sySE9k3rUXy7Y7CXJEr-1PXd8wgegNFmBjU34FIU-Snv4Yqty7kfH11ghRNo_YmEO5t0XeH0Evn41WlR1u16E0mmAnxTzXqtpJbIt-N6u2nN9WRDwJT9MUARbQULL42yOW43fh7IDgirNaX6gZezZo9pWGGx3gldDgAey-QdX',
+    name: 'Dr. Arun Patel, MD',
+    role: 'Metabolic Specialist • NY Licensed',
+    bio: 'Board-certified in Internal Medicine with a focus on metabolic health and longevity. Dr. Patel brings over a decade of clinical experience, combining evidence-based medicine with culturally tailored lifestyle interventions.',
+  },
+  {
+    img: 'https://lh3.googleusercontent.com/aida-public/AB6AXuCKKBKwB208t3OVUxdfur4zq3gryZwTXDPx1dATIl9zUHahutv9_LcqDhO_FsaOfzjN4r0Itk0u0qplVdugVKbrcO_YiRn1sr_iFMh7uaFgNBuPnFICY9x8jlOcKNEyJ8Njwo1lT7I4H0wpgn8JnI-CuqJLVrU_B02MMqWix81Fp1Gs7G_yoGRlXH7H4tFMzHkS9xRO2fAGimxwSKak_N37_XNTlbuR4K6lYGlOwaxvctIVLo5Wq9QjRXcywyDXVzD3O5zP10lTrBde',
+    name: 'Dr. Meera Sharma, MD',
+    role: 'Endocrinologist • NY Licensed',
+    bio: 'Specializing in advanced endocrinology and preventative care. Dr. Sharma is dedicated to dismantling the one-size-fits-all approach to metabolic disease, focusing on root-cause analysis and sustainable outcomes.',
+  },
+];
+---
+<Base
+  activePage="about"
+  title="About - Seaforest Health"
+  description="Physician-led, patient-centered metabolic care. A new standard that balances clinical rigor with deep respect for your cultural heritage and personal story."
+>
+
+  <!-- ────────── Hero ────────── -->
+  <section class="max-w-[1200px] mx-auto px-8 py-xl flex flex-col items-center text-center">
+    <h1 class="font-display-xl text-display-xl text-primary-container mb-md">Physician-Led. Patient-Centered.</h1>
+    <p class="font-body-lg text-body-lg text-on-surface-variant max-w-2xl">
+      We are building a new standard for metabolic care. One that balances clinical rigor with a deep respect for your cultural
+      heritage and personal story.
+    </p>
+  </section>
+
+  <!-- ────────── Mission ────────── -->
+  <section class="bg-surface-container-low py-xl">
+    <div class="max-w-[1200px] mx-auto px-8 grid md:grid-cols-2 gap-lg items-center">
+      <div>
+        <h2 class="font-headline-lg text-headline-lg text-primary-container mb-md">Care rooted in your story.</h2>
+        <p class="font-body-lg text-body-lg text-on-surface-variant mb-md">
+          True health cannot be prescribed in a vacuum. Our mission is to provide metabolic care that honors your background, your
+          diet, and your lifestyle. We believe that cultural competence is just as critical as clinical expertise when guiding you
+          toward long-term vitality.
+        </p>
+      </div>
+      <div class="rounded-xl overflow-hidden shadow-sm">
+        <img
+          alt="A compassionate South Asian physician in a modern, light-filled clinical setting."
+          class="w-full h-auto object-cover aspect-[4/3]"
+          src={missionImg}
+        />
+      </div>
+    </div>
+  </section>
+
+  <!-- ────────── Founders ────────── -->
+  <section class="max-w-[1200px] mx-auto px-8 py-xl">
+    <h2 class="font-headline-lg text-headline-lg text-primary-container text-center mb-lg">Meet the Founders</h2>
+    <div class="grid md:grid-cols-2 gap-gutter">
+      {founders.map((founder) => (
+        <div class="bg-surface-container-lowest border border-outline-variant/30 rounded-xl p-md flex flex-col gap-sm">
+          <div class="w-24 h-24 rounded-full bg-surface-container-high mb-sm overflow-hidden">
+            <img class="w-full h-full object-cover" alt={`Portrait of ${founder.name}`} src={founder.img} />
+          </div>
+          <h3 class="font-headline-md text-headline-md text-primary-container">{founder.name}</h3>
+          <p class="font-label-sm text-label-sm text-secondary uppercase tracking-wider">{founder.role}</p>
+          <p class="font-body-md text-body-md text-on-surface-variant mt-sm">{founder.bio}</p>
+        </div>
+      ))}
+    </div>
+  </section>
+
+  <!-- ────────── Philosophy ────────── -->
+  <section class="bg-primary-container text-on-primary py-xl">
+    <div class="max-w-3xl mx-auto px-8 text-center">
+      <span class="material-symbols-outlined text-4xl mb-sm text-tertiary-fixed-dim" style="font-variation-settings: 'FILL' 1;">health_and_safety</span>
+      <h2 class="font-headline-lg text-headline-lg mb-md">Defensive, credibility-first care.</h2>
+      <p class="font-body-lg text-body-lg text-inverse-primary/90">
+        We reject the noise of aggressive, medication-centric marketing. Our philosophy is anchored in clinical evidence,
+        prioritizing long-term health outcomes over quick fixes. We are building a sanctuary for healing, guided by physicians who
+        prioritize your safety and vitality.
+      </p>
+    </div>
+  </section>
+
+  <!-- ────────── Location ────────── -->
+  <section class="max-w-[1200px] mx-auto px-8 py-xl">
+    <div class="bg-surface-container-low rounded-xl p-lg flex flex-col md:flex-row items-center gap-lg border border-outline-variant/20">
+      <div class="flex-1">
+        <h2 class="font-headline-md text-headline-md text-primary-container mb-sm">Telemedicine practice serving all of New York State.</h2>
+        <p class="font-body-md text-body-md text-on-surface-variant mb-md">
+          Access our specialized metabolic care from the comfort of your home, anywhere in New York. We utilize secure,
+          high-quality telemedicine platforms to ensure your consultations are private, convenient, and comprehensive.
+        </p>
+        <a class="inline-block bg-transparent border border-secondary text-secondary rounded-full px-6 py-2 font-label-sm text-label-sm hover:bg-secondary/5 transition-all duration-300" href={`${base}how-it-works`}>
+          Learn More About Telehealth
+        </a>
+      </div>
+      <div class="w-full md:w-1/2 h-64 rounded-lg overflow-hidden bg-surface-container-high relative flex items-center justify-center">
+        <span class="material-symbols-outlined text-6xl text-secondary opacity-50" style="font-variation-settings: 'FILL' 1;">map</span>
+      </div>
+    </div>
+  </section>
+</Base>

@@ -1,0 +1,228 @@
+---
+import Base from '../layouts/Base.astro';
+
+const base = import.meta.env.BASE_URL.replace(/\/?$/, '/');
+const heroImg =
+  'https://lh3.googleusercontent.com/aida-public/AB6AXuAU6j6rsaTPDFznpfmPYr4hW1uEPJSRzcKkaesSG5kt6krBtJ2P9B1hq4ueW8FODOSzMiky9O0eFYmnrg1ct6fFr4p1zgK4dGGVcF9iwYGPi4LgOr9tGSeHKmyojO00g290mtCFjJ58ScigCsemqq568IsETEL3VSZ9dcU0TuhvrJZ8O3Xhgatc33IDs1vvi1errGxx523-gVFg7U-6IbdzNdp9iKkBBVqhmH6QBrZY8oF7PRkHVg7UnpG_E06roX4eTbig4IfqSPP1';
+const clinicImg =
+  'https://lh3.googleusercontent.com/aida-public/AB6AXuDYMFd4jHxFpsfBDFzETsk0-StjmJ1txgZQfjYoANZx6ISkCIUj1JQULpeY5K-Rgy_GQsPC3AXEnpTmKSqZrWbcX5JiEY4tUbgVBCR1Oks5kIDhAw47NUijrnJ2B_mM7n23Ui-yRfYcnwE2IHaFJ_xUdNqBAYVRxa9ft5tmJIBEc0HhSS4kWM_OYkDNWuQRj1Cfy30e0EzchHOj1i9isogLp-yNig1UIbcKy4OqVnwrVG8G9IRwEPmC31CKGWKSKkDOtP59NEClEU2f';
+---
+<Base activePage="home">
+
+  <!-- ────────── Hero ────────── -->
+  <section class="relative w-full min-h-[700px] md:min-h-[820px] flex items-center justify-center overflow-hidden">
+    <div class="absolute inset-0 z-0">
+      <img
+        alt="Atmospheric photograph of the Sundarbans mangrove forest in Bangladesh with morning mist."
+        class="w-full h-full object-cover opacity-90 mix-blend-multiply"
+        src={heroImg}
+      />
+      <div class="absolute inset-0 bg-gradient-to-r from-surface/90 via-surface/70 to-transparent"></div>
+    </div>
+    <div class="relative z-10 max-w-[1200px] w-full mx-auto px-8 py-20 flex flex-col md:flex-row items-center gap-12">
+      <div class="max-w-2xl flex flex-col gap-6">
+        <span class="font-label-sm text-label-sm text-on-surface-variant uppercase tracking-widest">A New Standard of Care</span>
+        <h1 class="font-display-xl text-display-xl text-primary leading-tight">Care Rooted in Your Story.</h1>
+        <p class="font-body-lg text-body-lg text-on-surface-variant max-w-xl">
+          Physician-led, personalized primary care for South Asian adults. Direct Primary Care. HSA-Eligible. $149/month.
+        </p>
+        <div class="flex flex-col sm:flex-row gap-4 mt-4">
+          <a
+            class="bg-primary text-on-primary font-label-sm text-label-sm px-8 py-4 rounded-full hover:bg-on-primary-fixed-variant transition-colors flex items-center justify-center gap-2"
+            href={`${base}pricing`}
+          >
+            Become a Member
+            <span class="material-symbols-outlined text-sm">arrow_forward</span>
+          </a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ────────── The Problem ────────── -->
+  <section class="max-w-[1200px] mx-auto px-8 py-xl">
+    <div class="grid md:grid-cols-2 gap-16 items-center">
+      <div>
+        <h2 class="font-headline-lg text-headline-lg text-primary mb-6">The Hidden Risk in Our Heritage.</h2>
+        <p class="font-body-md text-body-md text-on-surface-variant mb-6">
+          South Asian adults face a significantly higher risk of cardiometabolic diseases—such as type 2 diabetes and heart
+          disease—often occurring at lower Body Mass Indices (BMI) compared to other populations.
+        </p>
+        <p class="font-body-md text-body-md text-on-surface-variant">
+          Standard Western medical metrics frequently miss these early warning signs. We need a care model that understands our
+          specific genetic predisposition and cultural context, moving beyond the "one-size-fits-all" approach.
+        </p>
+      </div>
+      <div class="bg-surface-container-low p-12 rounded-xl border border-surface-variant relative overflow-hidden">
+        <div class="absolute top-0 right-0 p-4 opacity-10">
+          <span class="material-symbols-outlined text-6xl text-primary">monitoring</span>
+        </div>
+        <div class="relative z-10 flex flex-col gap-8">
+          <div class="flex gap-4 items-start">
+            <div class="bg-primary-container/10 p-3 rounded-full text-primary-container shrink-0">
+              <span class="material-symbols-outlined">warning</span>
+            </div>
+            <div>
+              <h3 class="font-headline-md text-headline-md text-primary mb-2">Higher Incidence</h3>
+              <p class="font-body-md text-body-md text-on-surface-variant">Elevated risk of insulin resistance and heart disease even at healthy weights.</p>
+            </div>
+          </div>
+          <div class="flex gap-4 items-start">
+            <div class="bg-primary-container/10 p-3 rounded-full text-primary-container shrink-0">
+              <span class="material-symbols-outlined">visibility_off</span>
+            </div>
+            <div>
+              <h3 class="font-headline-md text-headline-md text-primary mb-2">Missed Signals</h3>
+              <p class="font-body-md text-body-md text-on-surface-variant">Standard BMI charts can delay crucial metabolic interventions for South Asians.</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ────────── Visual Divider ────────── -->
+  <div class="w-full max-w-[400px] mx-auto h-px bg-gradient-to-r from-transparent via-outline-variant to-transparent my-12 opacity-50"></div>
+
+  <!-- ────────── The Solution (Bento Grid) ────────── -->
+  <section class="max-w-[1200px] mx-auto px-8 py-xl bg-surface">
+    <div class="text-center max-w-3xl mx-auto mb-16">
+      <span class="font-label-sm text-label-sm text-on-surface-variant uppercase tracking-widest mb-4 block">Our Approach</span>
+      <h2 class="font-headline-lg text-headline-lg text-primary mb-6">Comprehensive Metabolic Primary Care.</h2>
+      <p class="font-body-lg text-body-lg text-on-surface-variant">
+        Proactive, culturally competent medicine managed by a single, dedicated physician who knows your story.
+      </p>
+    </div>
+    <div class="grid grid-cols-1 md:grid-cols-3 gap-6">
+      <!-- Main Focus Card -->
+      <div class="md:col-span-2 bg-surface-container-lowest p-8 rounded-xl border border-surface-variant shadow-[0_4px_40px_-10px_rgba(6,27,14,0.05)] hover:shadow-[0_8px_50px_-10px_rgba(6,27,14,0.08)] transition-all duration-300">
+        <div class="flex justify-between items-start mb-12">
+          <h3 class="font-headline-md text-headline-md text-primary">Weight &amp; Obesity Medicine</h3>
+          <span class="material-symbols-outlined text-primary-container text-3xl">scale</span>
+        </div>
+        <p class="font-body-md text-body-md text-on-surface-variant mb-6">
+          Sustainable, evidence-based management of weight and body composition, utilizing advanced pharmacotherapy and tailored
+          lifestyle modifications that respect your dietary heritage.
+        </p>
+        <div class="flex flex-wrap gap-2">
+          <span class="bg-secondary-container text-on-secondary-container px-3 py-1 rounded-full font-label-sm text-label-sm">GLP-1 Management</span>
+          <span class="bg-secondary-container text-on-secondary-container px-3 py-1 rounded-full font-label-sm text-label-sm">Body Composition</span>
+        </div>
+      </div>
+      <!-- Secondary Cards -->
+      <div class="bg-surface-container-lowest p-8 rounded-xl border border-surface-variant shadow-[0_4px_40px_-10px_rgba(6,27,14,0.05)] flex flex-col justify-between">
+        <div>
+          <div class="flex justify-between items-start mb-6">
+            <h3 class="font-headline-md text-headline-md text-primary">Prediabetes</h3>
+            <span class="material-symbols-outlined text-primary-container text-3xl">water_drop</span>
+          </div>
+          <p class="font-body-md text-body-md text-on-surface-variant text-sm">Early detection and aggressive reversal strategies for insulin resistance before it progresses.</p>
+        </div>
+      </div>
+      <div class="bg-surface-container-lowest p-8 rounded-xl border border-surface-variant shadow-[0_4px_40px_-10px_rgba(6,27,14,0.05)] flex flex-col justify-between">
+        <div>
+          <div class="flex justify-between items-start mb-6">
+            <h3 class="font-headline-md text-headline-md text-primary">Blood Pressure</h3>
+            <span class="material-symbols-outlined text-primary-container text-3xl">favorite</span>
+          </div>
+          <p class="font-body-md text-body-md text-on-surface-variant text-sm">Precise management of hypertension to protect cardiovascular health long-term.</p>
+        </div>
+      </div>
+      <div class="md:col-span-2 bg-primary text-on-primary p-8 rounded-xl relative overflow-hidden flex items-center">
+        <div class="absolute right-0 bottom-0 opacity-10 transform translate-x-1/4 translate-y-1/4">
+          <span class="material-symbols-outlined text-[150px]">medication</span>
+        </div>
+        <div class="relative z-10 max-w-lg">
+          <h3 class="font-headline-md text-headline-md text-on-primary mb-4">Advanced Lipidology</h3>
+          <p class="font-body-md text-body-md text-on-primary/80">
+            Beyond basic cholesterol panels. We look at advanced lipid particles (ApoB, Lp(a)) crucial for assessing true risk in
+            South Asian populations.
+          </p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ────────── Pricing & Benefit ────────── -->
+  <section class="bg-surface-container-low py-xl border-y border-surface-variant">
+    <div class="max-w-[1200px] mx-auto px-8">
+      <div class="flex flex-col md:flex-row gap-16 items-center">
+        <div class="flex-1">
+          <h2 class="font-headline-lg text-headline-lg text-primary mb-6">Accessible, Transparent Care.</h2>
+          <p class="font-body-lg text-body-lg text-on-surface-variant mb-8">
+            Direct Primary Care means no insurance middlemen, no surprise bills, and unhurried visits. Just a clear, flat monthly
+            fee for unrestricted access to your physician.
+          </p>
+          <div class="bg-surface p-6 rounded-xl border border-surface-variant inline-block">
+            <div class="flex items-baseline gap-2 mb-2">
+              <span class="font-display-xl text-display-xl text-primary">$149</span>
+              <span class="font-body-md text-body-md text-on-surface-variant">/ month</span>
+            </div>
+            <div class="flex items-center gap-2 text-primary-container mt-4 bg-primary-container/5 p-3 rounded-lg">
+              <span class="material-symbols-outlined text-xl">account_balance_wallet</span>
+              <span class="font-label-sm text-label-sm">HSA/FSA Eligible</span>
+            </div>
+            <p class="font-body-md text-body-md text-on-surface-variant text-sm mt-3 max-w-xs">
+              Our membership fee falls entirely under the federal cap for HSA eligibility, maximizing your tax-advantaged health
+              dollars.
+            </p>
+          </div>
+        </div>
+        <div class="flex-1 relative">
+          <img
+            alt="Modern clinic interior"
+            class="rounded-xl shadow-lg border border-surface-variant object-cover aspect-square md:aspect-auto w-full"
+            src={clinicImg}
+          />
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ────────── Trust Signals ────────── -->
+  <section class="max-w-[1200px] mx-auto px-8 py-xl">
+    <div class="text-center mb-16">
+      <h2 class="font-headline-lg text-headline-lg text-primary mb-4">Evidence-Based. Heritage-Informed.</h2>
+    </div>
+    <div class="flex flex-wrap justify-center gap-8 md:gap-16">
+      <div class="flex flex-col items-center text-center max-w-[200px]">
+        <div class="w-16 h-16 rounded-full bg-surface-container flex items-center justify-center mb-4 text-primary">
+          <span class="material-symbols-outlined text-3xl">stethoscope</span>
+        </div>
+        <h4 class="font-headline-md text-headline-md text-primary text-lg mb-2">Physician-Led</h4>
+        <p class="font-body-md text-body-md text-on-surface-variant text-sm">Direct, unhurried care from a dedicated medical doctor.</p>
+      </div>
+      <div class="flex flex-col items-center text-center max-w-[200px]">
+        <div class="w-16 h-16 rounded-full bg-surface-container flex items-center justify-center mb-4 text-primary">
+          <span class="material-symbols-outlined text-3xl">location_city</span>
+        </div>
+        <h4 class="font-headline-md text-headline-md text-primary text-lg mb-2">New York Based</h4>
+        <p class="font-body-md text-body-md text-on-surface-variant text-sm">Serving patients throughout NY via telehealth and local consults.</p>
+      </div>
+      <div class="flex flex-col items-center text-center max-w-[200px]">
+        <div class="w-16 h-16 rounded-full bg-surface-container flex items-center justify-center mb-4 text-primary">
+          <span class="material-symbols-outlined text-3xl">science</span>
+        </div>
+        <h4 class="font-headline-md text-headline-md text-primary text-lg mb-2">Rigorous Science</h4>
+        <p class="font-body-md text-body-md text-on-surface-variant text-sm">Treatments rooted in the latest metabolic and cardiovascular research.</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- ────────── CTA ────────── -->
+  <section class="bg-primary text-on-primary py-xl px-8 mt-12 text-center rounded-t-3xl max-w-[1200px] mx-auto">
+    <div class="max-w-2xl mx-auto flex flex-col items-center">
+      <h2 class="font-headline-lg text-headline-lg text-on-primary mb-6">Begin Your Journey to Vitality.</h2>
+      <p class="font-body-lg text-body-lg text-on-primary/80 mb-10">
+        Space is limited to ensure every patient receives exceptional, personalized attention. Secure your spot today.
+      </p>
+      <a
+        class="bg-surface text-primary font-label-sm text-label-sm px-10 py-4 rounded-full hover:bg-surface-variant transition-colors flex items-center gap-2"
+        href={`${base}pricing`}
+      >
+        Join the Waitlist
+        <span class="material-symbols-outlined text-sm">arrow_forward</span>
+      </a>
+    </div>
+  </section>
+</Base>

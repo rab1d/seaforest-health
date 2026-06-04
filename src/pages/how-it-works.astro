@@ -1,0 +1,126 @@
+---
+import Base from '../layouts/Base.astro';
+
+const consultImg =
+  'https://lh3.googleusercontent.com/aida-public/AB6AXuCputsSV_sl7WdRRit--U-u8ZZFwto8Cg6rN_M7XwW9uCWT2B3Po-oDKFyKocH__JR7bTWWXPFxF0niUBeQOeofg6jbVeO9ABQbKV63aaf8sAxpMQ8HE3CSYOhup2V5FVO2UXOAbaxkNy3B4PdgWmq896z3kHXutXGrtW0IktepFI69t7hal_fAEs3hdBaIBPKIfT3FDDjtuYHzniP-PAK3dT6N9b52flgTAUMCl7R2pu_sHAQWhP_i_10cl50Et-j0ZQTz0vrWDRz1';
+---
+<Base
+  activePage="how-it-works"
+  title="How It Works - Seaforest Health"
+  description="A smarter way to access metabolic care. Transparent pricing, modern convenience, and culturally adapted care through Direct Primary Care."
+>
+
+  <!-- ────────── Hero ────────── -->
+  <section class="max-w-[1200px] mx-auto px-8 py-xl flex flex-col md:flex-row items-center gap-16">
+    <div class="flex-1 space-y-6">
+      <h1 class="font-display-xl text-display-xl text-primary-container">A Smarter Way to Access Care.</h1>
+      <p class="font-body-lg text-body-lg text-on-surface-variant max-w-2xl leading-relaxed">
+        Experience metabolic healthcare that prioritizes your relationship with your physician over insurance bureaucracy.
+        Transparent pricing, modern convenience, and culturally adapted care.
+      </p>
+      <div class="pt-4">
+        <a class="inline-flex items-center gap-2 text-primary font-label-sm text-label-sm uppercase tracking-wider hover:text-secondary transition-colors" href="#dpc-model">
+          Explore the Model
+          <span class="material-symbols-outlined" style="font-variation-settings: 'FILL' 1;">arrow_downward</span>
+        </a>
+      </div>
+    </div>
+    <div class="flex-1 w-full h-[500px] rounded-2xl overflow-hidden ambient-shadow">
+      <img
+        alt="A serene, minimalist medical office with a South Asian physician consulting a patient in natural light."
+        class="w-full h-full object-cover"
+        src={consultImg}
+      />
+    </div>
+  </section>
+
+  <!-- ────────── Spacer ────────── -->
+  <div class="max-w-[1200px] mx-auto px-8 py-12 flex justify-center opacity-30">
+    <span class="material-symbols-outlined text-4xl text-secondary">eco</span>
+  </div>
+
+  <!-- ────────── DPC Section ────────── -->
+  <section class="bg-surface-container-low py-xl" id="dpc-model">
+    <div class="max-w-[1200px] mx-auto px-8">
+      <div class="text-center max-w-3xl mx-auto mb-16">
+        <h2 class="font-headline-lg text-headline-lg text-primary-container mb-4">What is Direct Primary Care (DPC)?</h2>
+        <p class="font-body-lg text-body-lg text-on-surface-variant">
+          We bypass insurance to offer you direct, unrestricted access to your physician for a flat monthly fee. It's healthcare
+          the way it should be.
+        </p>
+      </div>
+      <div class="grid grid-cols-1 md:grid-cols-3 gap-8">
+        <div class="bg-surface-container-lowest p-8 rounded-xl border border-secondary-container ambient-shadow-hover transition-all duration-300">
+          <div class="w-12 h-12 bg-primary-fixed text-primary-container rounded-full flex items-center justify-center mb-6">
+            <span class="material-symbols-outlined">payments</span>
+          </div>
+          <h3 class="font-headline-md text-headline-md text-on-surface mb-3">Simple Monthly Membership</h3>
+          <p class="font-body-md text-body-md text-on-surface-variant">
+            One flat fee covers your ongoing metabolic care, lifestyle counseling, and medication management. No surprise bills.
+          </p>
+        </div>
+        <div class="bg-surface-container-lowest p-8 rounded-xl border border-secondary-container ambient-shadow-hover transition-all duration-300">
+          <div class="w-12 h-12 bg-primary-fixed text-primary-container rounded-full flex items-center justify-center mb-6">
+            <span class="material-symbols-outlined">block</span>
+          </div>
+          <h3 class="font-headline-md text-headline-md text-on-surface mb-3">No Insurance Billing</h3>
+          <p class="font-body-md text-body-md text-on-surface-variant">
+            By not billing insurance for visits, we eliminate administrative overhead and pass the savings directly to you,
+            ensuring care focuses solely on your health.
+          </p>
+        </div>
+        <div class="bg-surface-container-lowest p-8 rounded-xl border border-secondary-container ambient-shadow-hover transition-all duration-300">
+          <div class="w-12 h-12 bg-primary-fixed text-primary-container rounded-full flex items-center justify-center mb-6">
+            <span class="material-symbols-outlined">stethoscope</span>
+          </div>
+          <h3 class="font-headline-md text-headline-md text-on-surface mb-3">Direct Physician Access</h3>
+          <p class="font-body-md text-body-md text-on-surface-variant">
+            Message your doctor directly, schedule ample time for visits, and build a lasting relationship rooted in understanding
+            your unique background.
+          </p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ────────── HSA Eligibility ────────── -->
+  <section class="max-w-[1200px] mx-auto px-8 py-xl">
+    <div class="flex flex-col md:flex-row gap-16 items-start">
+      <div class="flex-1 space-y-6">
+        <div class="inline-flex items-center gap-2 px-3 py-1 bg-secondary-container text-on-secondary-container font-label-sm text-label-sm rounded-full">
+          <span class="material-symbols-outlined text-[16px]">account_balance</span>
+          HSA/FSA Eligible
+        </div>
+        <h2 class="font-headline-lg text-headline-lg text-primary-container">Maximize Your Health Savings.</h2>
+        <p class="font-body-lg text-body-lg text-on-surface-variant">
+          Thanks to the OBBBA Act of 2025, Direct Primary Care memberships are now definitively HSA-eligible. Because our
+          $149/month fee is under the $150 IRS threshold, you can use pre-tax dollars for your entire membership.
+        </p>
+        <p class="font-body-md text-body-md text-on-surface-variant">
+          This effectively reduces your out-of-pocket cost significantly, depending on your tax bracket.
+        </p>
+      </div>
+      <div class="flex-1 w-full">
+        <div class="bg-surface-bright rounded-2xl border border-outline-variant overflow-hidden ambient-shadow">
+          <div class="bg-surface-container-high px-6 py-4 border-b border-outline-variant">
+            <h3 class="font-headline-md text-headline-md text-on-surface">Effective Monthly Cost</h3>
+          </div>
+          <div class="p-6">
+            <div class="flex justify-between items-center py-4 border-b border-surface-dim">
+              <span class="font-body-md text-body-md text-on-surface-variant">Base Membership</span>
+              <span class="font-headline-md text-headline-md text-primary">$149</span>
+            </div>
+            <div class="flex justify-between items-center py-4 border-b border-surface-dim">
+              <span class="font-body-md text-body-md text-on-surface-variant">Estimated Tax Savings (assuming 30% rate)</span>
+              <span class="font-body-md text-body-md text-secondary">-$44.70</span>
+            </div>
+            <div class="flex justify-between items-center pt-6 pb-2">
+              <span class="font-label-sm text-label-sm font-bold uppercase text-on-surface">Effective Cost</span>
+              <span class="font-display-xl text-[40px] leading-tight text-primary-container">~$104<span class="text-xl font-normal text-on-surface-variant">/mo</span></span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+</Base>
